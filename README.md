@@ -1,16 +1,30 @@
-## Hi there 👋
+# Hi, I'm CrazyViperPilot 👋
 
-<!--
-**CrazyViperPilot/CrazyViperPilot** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Product Owner | Software Engineer | Aviation Enthusiast**
 
-Here are some ideas to get you started:
+I’m a tech-driven Product Owner transitioning into Solution Architecture. My professional journey is fueled by a simple obsession: **making use of data**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🚀 My Journey
+
+* **The Scale:** Started my journey dealing with massive data structures during my time at **CERN**.
+* **The Precision:** Transitioned to the **banking sector**, translating complex financial requirements into robust technical solutions.
+* **The Present:** Bridging the gap between high-level business vision and deep technical execution.
+* **The Future:** Transitioning to **Solution Architect**—excited to focus deeply on technology and architecture rather than pure coordination.
+
+---
+
+### 🧠 Tech Philosophy & Experiments
+
+* ⚡ **Data Processing:** If it helps to extract real value out of data, I'm interested.
+* 🔮 **Vibe Coding:** Currently exploring the limits of AI-assisted coding to see how far the "vibe" can take us (purely for fun personal projects).
+* 🗣️ **The Human Element:** Despite the AI hype, I firmly believe that software engineering is ultimately about **human communication, empathy, and judgment**.
+
+---
+
+### 🕹️ Off-Duty
+
+When I'm not designing technical solutions, you'll find me at 30,000 feet, pulling Gs and flying F-16s in **DCS** (Digital Combat Simulator).
+
+*Let's connect if you want to talk about data pipelines, architecture, or aviation.*
